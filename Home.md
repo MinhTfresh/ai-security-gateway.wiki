@@ -3,12 +3,12 @@ Welcome to the ai-security-gateway wiki!
 AI Security Gateway & Container Sandbox Ecosystem
 Copyright 2026 MinhTfresh. All Rights Reserved.
 
-This product includes software developed by Minh Thai (https://github.com).
+This product includes software developed by Minh Thai (https://github.com/MinhTfresh).
 
 This product is licensed under the Apache License, Version 2.0.
 You may not use this product except in compliance with the License.
 You may obtain a copy of the License at:
-http://apache.org
+https://www.apache.org/licenses/LICENSE-2.0
 
 -------------------------------------------------------------------
 Third-Party Software Attributions:
